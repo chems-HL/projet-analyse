@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "vgDgBK9Qnxg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hamai\\OneDrive\\Documents\\GitHub\\projet-analyse\\hello\\hello\\hello.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hamai\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.33\\microsoft.windowsdesktop.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\hamai\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.33\\microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\hamai\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.33\\microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\hamai\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.33\\microsoft.netcore.app.host.win-x64.8.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}
